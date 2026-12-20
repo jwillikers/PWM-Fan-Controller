@@ -50,7 +50,7 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 [[package]]
 name = "ch32-hal"
 version = "0.1.0"
-source = "git+https://github.com/ch32-rs/ch32-hal.git?rev=f2be1bca8d8e0dc3892668afa7b558c6f2c1a19d#f2be1bca8d8e0dc3892668afa7b558c6f2c1a19d"
+source = "git+https://github.com/ch32-rs/ch32-hal.git?rev=ff17a8bcaf5466a3d0a41af3c901ae32365eab02#ff17a8bcaf5466a3d0a41af3c901ae32365eab02"
 dependencies = [
  "bitmaps",
  "ch32-metapac",
@@ -82,7 +82,7 @@ dependencies = [
 [[package]]
 name = "ch32-metapac"
 version = "0.3.0"
-source = "git+https://github.com/ch32-rs/ch32-metapac?rev=3e039108e0f9320aadc2f8f76a87556e7da50c75#3e039108e0f9320aadc2f8f76a87556e7da50c75"
+source = "git+https://github.com/ch32-rs/ch32-metapac?rev=b97cb92fc6ef5a66121ca5c2ddc4c452132e97a0#b97cb92fc6ef5a66121ca5c2ddc4c452132e97a0"
 dependencies = [
  "cortex-m",
  "riscv",
