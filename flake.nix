@@ -15,7 +15,7 @@
         treefmt-nix.follows = "treefmt-nix";
       };
     };
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     pre-commit-hooks = {
       url = "github:cachix/pre-commit-hooks.nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -411,15 +411,18 @@
           # Audit licenses
           attiny85-deny = boards.attiny85.craneLib.cargoDeny {
             inherit (boards.attiny85.commonArgs) src;
-            cargoDenyChecks = "--config ${./deny.toml} bans licenses sources";
+            cargoDenyExtraArgs = "--config ${./deny.toml}";
+            cargoDenyChecks = "bans licenses sources";
           };
           pico-deny = boards.pico.craneLib.cargoDeny {
             inherit (boards.pico.commonArgs) src;
-            cargoDenyChecks = "--config ${./deny.toml} bans licenses sources";
+            cargoDenyExtraArgs = "--config ${./deny.toml}";
+            cargoDenyChecks = "bans licenses sources";
           };
           qt-py-ch32v203-deny = boards.qt-py-ch32v203.craneLib.cargoDeny {
             inherit (boards.qt-py-ch32v203.commonArgs) src;
-            cargoDenyChecks = "--config ${./deny.toml} bans licenses sources";
+            cargoDenyExtraArgs = "--config ${./deny.toml}";
+            cargoDenyChecks = "bans licenses sources";
           };
 
           # Run tests with cargo-nextest
